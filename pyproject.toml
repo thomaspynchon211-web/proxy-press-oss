@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "proxy-press-oss"
+version = "0.1.0"
+description = "Local print-sheet preparation and quality manifests for Silhouette Card Maker"
+requires-python = ">=3.10"
+dependencies = ["Pillow>=10", "pypdf>=4"]
+readme = "README.md"
+license = {file = "LICENSE"}
+
+[tool.setuptools.packages.find]
+include = ["proxy_press_oss*"]
